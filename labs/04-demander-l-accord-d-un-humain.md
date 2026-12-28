@@ -4,7 +4,7 @@
 
 L’agent peut payer les petites factures. Au-delà de 1000 €, une personne décide.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/agents/lab-4/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-agents-ia/lab-4/)
 
 Durée : 30 min. Avant : Lab 3
 

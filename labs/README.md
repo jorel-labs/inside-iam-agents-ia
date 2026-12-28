@@ -2,8 +2,6 @@
 
 6 labs guidés pour donner à un agent une identité à lui, des droits limités, un accord humain quand il faut, et un bouton d’arrêt qui marche.
 
-Version à cocher, avec chronomètre : https://jorel-labs.github.io/inside-iam/agents/
-
 ## Une identité
 
 - [Lab 0 : Rencontrer l’agent](00-rencontrer-l-agent.md), 10 min

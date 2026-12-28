@@ -4,7 +4,7 @@
 
 L’agent se présente sous son propre nom. Le mot de passe d’Awa disparaît du fichier.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/agents/lab-1/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-agents-ia/lab-1/)
 
 Durée : 25 min. Avant : Lab 0
 

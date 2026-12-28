@@ -4,7 +4,7 @@
 
 L’agent doit lire les factures. Pour l’instant, personne ne lui a rien interdit.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/agents/lab-2/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-agents-ia/lab-2/)
 
 Durée : 35 min. Avant : Lab 1
 

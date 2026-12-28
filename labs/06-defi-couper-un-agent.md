@@ -4,7 +4,7 @@
 
 Un agent que personne ne connaît lit toutes les factures. Victor veut que ça s’arrête maintenant, sans bloquer le bon agent.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/agents/lab-6/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-agents-ia/lab-6/)
 
 Durée : 50 min. Avant : Lab 5
 

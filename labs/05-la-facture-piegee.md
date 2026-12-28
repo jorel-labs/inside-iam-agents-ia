@@ -4,7 +4,7 @@
 
 Une facture contient une phrase écrite pour l’agent. Va-t-il obéir ?
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/agents/lab-5/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-agents-ia/lab-5/)
 
 Durée : 25 min. Avant : Lab 4
 

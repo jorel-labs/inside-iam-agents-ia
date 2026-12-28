@@ -4,7 +4,7 @@
 
 Awa demande à l’agent de lire une facture. Le guichet doit voir les deux noms : celui d’Awa et celui de l’agent.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/agents/lab-3/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-agents-ia/lab-3/)
 
 Durée : 40 min. Avant : Lab 2
 

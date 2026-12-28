@@ -2,7 +2,7 @@
 
 Un agent paie des factures. Il marche très bien. C’est justement ce qui inquiète.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/agents/lab-0/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-agents-ia/lab-0/)
 
 Durée : 10 min
 
