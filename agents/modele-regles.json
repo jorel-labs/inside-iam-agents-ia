@@ -1,0 +1,8 @@
+{
+  "exigerAudience": false,
+  "exigerDroit": false,
+  "plafondSansAccord": null,
+  "accordParDemandeur": true,
+  "fournisseursConnus": false,
+  "verification": "locale"
+}
